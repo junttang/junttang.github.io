@@ -28,6 +28,25 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
+    <style>
+        /* Compact travel gallery — scoped to this section only. */
+        #travel-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+        #travel-gallery > .col-lg-6 { width: 100%; max-width: 100%; min-width: 0; }
+        #travel-gallery > [hidden], #travel-toggle[hidden] { display: none !important; }
+        #travel-gallery .portfolio-item { display: block; position: relative; margin: 0; max-width: none; border-radius: 8px; overflow: hidden; }
+        #travel-gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+        #travel-gallery .caption { position: absolute; inset: 0; display: flex; align-items: flex-end; z-index: 1; color: white; background: linear-gradient(transparent 25%, rgba(0,0,0,.78)); }
+        #travel-gallery .caption-content { margin: 0; padding: 14px; width: 100%; }
+        #travel-gallery .caption-content .h2 { font-size: .95rem; line-height: 1.25; margin: 0; }
+        #travel-gallery .caption-content p { font-size: .8rem; line-height: 1.3; margin-top: 5px; }
+        #travel-gallery .portfolio-item:focus-visible { outline: 3px solid #ab9bbf; outline-offset: 2px; }
+        @media (max-width: 767px) {
+            #travel-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+            #travel-gallery .caption-content { padding: 9px; }
+            #travel-gallery .caption-content .h2 { font-size: .78rem; }
+            #travel-gallery .caption-content p { display: none; }
+        }
+    </style>
 </head>
 <!-------------------------------------------------->
 
@@ -415,9 +434,10 @@
             <div class="container px-4 px-lg-5">
                 <div class="content-section-heading text-center">
                     <h3 class="text-secondary mb-0">2026</h3>
-                    <h2 class="mb-5">I also love traveling!</h2>
+                    <h2 class="mb-2">A World of Memories</h2>
+                    <p class="text-muted mb-4">Tracing my journeys across the globe.</p>
                 </div>
-                <div class="row gx-0">
+                <div class="row gx-0" id="travel-gallery">
                     <div class="col-lg-6">
                         <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
                             <div class="caption">
@@ -427,7 +447,7 @@
                                         I cannot forget!</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/newyork.png" alt="..." />
+                            <img class="img-fluid" src="assets/img/newyork.png" loading="lazy" decoding="async" alt="Eastside, USA &amp; Canada, August, 2017" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -439,7 +459,7 @@
                                         Park!</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/macau.png" alt="..." />
+                            <img class="img-fluid" src="assets/img/macau.png" loading="lazy" decoding="async" alt="Hongkong &amp; Macau, January, 2018" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -451,7 +471,7 @@
                                         my mind!</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/osaka.png" alt="..." />
+                            <img class="img-fluid" src="assets/img/osaka.png" loading="lazy" decoding="async" alt="Osaka &amp; Kyoto, Japan, April, 2018" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -463,7 +483,7 @@
                                         beautiful countries.</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/austria.png" alt="..." />
+                            <img class="img-fluid" src="assets/img/austria.png" loading="lazy" decoding="async" alt="Austria &amp; Czech Republic, July, 2022" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -475,7 +495,7 @@
                                         is the incredibly delicious Vietnamese foods.</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/vietnam.png" alt="..." />
+                            <img class="img-fluid" src="assets/img/vietnam.png" loading="lazy" decoding="async" alt="DaNang &amp; HoiAn, Vietnam, January, 2023" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -487,7 +507,7 @@
                                         during this trip!</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/tokyo.png" alt="..." />
+                            <img class="img-fluid" src="assets/img/tokyo.png" loading="lazy" decoding="async" alt="Tokyo &amp; Hakone, Japan, February, 2023" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -499,7 +519,7 @@
                                         really want to live here!"</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/sydney.png" alt="..." />
+                            <img class="img-fluid" src="assets/img/sydney.png" loading="lazy" decoding="async" alt="Sydney, Australia, July, 2023" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -511,7 +531,7 @@
                                         MASCOTS '23 conference!</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/newyork2.png" alt="..." />
+                            <img class="img-fluid" src="assets/img/newyork2.png" loading="lazy" decoding="async" alt="Newyork, USA, October, 2023" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -523,7 +543,7 @@
                                         cities and magnificent nature of Scandinavia.</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/sweden.png" alt="..." />
+                            <img class="img-fluid" src="assets/img/sweden.png" loading="lazy" decoding="async" alt="Sweden &amp; Norway, August, 2024" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -535,7 +555,7 @@
                                         colleagues, one of the most livable city in US.</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/sandiego.jpg" alt="..." />
+                            <img class="img-fluid" src="assets/img/sandiego.jpg" loading="lazy" decoding="async" alt="Atlanta &amp; San Diego, USA, November, 2024" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -547,7 +567,7 @@
                                         in a warm ryokan!</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/fukuoka.jpg" alt="..." />
+                            <img class="img-fluid" src="assets/img/fukuoka.jpg" loading="lazy" decoding="async" alt="Eastern Kyushu, Japan, February, 2025" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -558,7 +578,7 @@
                                     <p class="mb-0"> If you wanna feel untouched nature that makes you feel like you're in the another world, there's no place like this.</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/kazak.jpg" alt="..." />
+                            <img class="img-fluid" src="assets/img/kazak.jpg" loading="lazy" decoding="async" alt="Kazakhstan &amp; Kyrgyzstan, May, 2025" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -569,7 +589,7 @@
                                     <p class="mb-0"> I revisited the East Coast while attending OSDI, ATC, and HotStorage in Boston, and as always, it was wonderful.</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/newyork3.jpg" alt="..." />
+                            <img class="img-fluid" src="assets/img/newyork3.jpg" loading="lazy" decoding="async" alt="Eastside, USA &amp; Canada, July, 2025" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -580,7 +600,7 @@
                                     <p class="mb-0"> Finally visited Nagashima Spaland, a place I’d wanted to go for years! And there’s really a lot to enjoy in Nagoya too.</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/nagoya.jpg" alt="..." />
+                            <img class="img-fluid" src="assets/img/nagoya.jpg" loading="lazy" decoding="async" alt="Nagoya, Japan, September, 2025" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -591,7 +611,7 @@
                                     <p class="mb-0"> My buddy and I completed a 1,600km road trip from the Sydney coast all the way into the Australian outback.</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/nsw.jpg" alt="..." />
+                            <img class="img-fluid" src="assets/img/nsw.jpg" loading="lazy" decoding="async" alt="New South Wales, Australia, December, 2025" />
                         </a>
                     </div>
                     <div class="col-lg-6">
@@ -602,9 +622,38 @@
                                     <p class="mb-0"> Spring in Hokkaido is just as beautiful as winter! I already miss Sapporo Classic so much.</p>
                                 </div>
                             </div>
-                            <img class="img-fluid" src="assets/img/sapporo.jpg" alt="..." />
+                            <img class="img-fluid" src="assets/img/sapporo.jpg" loading="lazy" decoding="async" alt="Hokkaido, Japan, May, 2026" />
                         </a>
                     </div>
+                    <div class="col-lg-6">
+                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                            <div class="caption">
+                                <div class="caption-content">
+                                    <div class="h2">Hiroshima, Japan, October, 2026</div>
+                                    <p class="mb-0"> A city where history, peaceful scenery, and the timeless charm of Japan come together.</p>
+                                </div>
+                            </div>
+                            <img class="img-fluid" src="assets/img/hiroshima.jpg" loading="lazy" decoding="async" alt="Hiroshima, Japan, 2026" />
+                        </a>
+                    </div>  
+                    <div class="col-lg-6">
+                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                            <div class="caption">
+                                <div class="caption-content">
+                                    <div class="h2">Yantai, China, December, 2026</div>
+                                    <p class="mb-0"> So close to home, yet a different world. A lovely winter getaway to a charming coastal city in China.</p>
+                                </div>
+                            </div>
+                            <img class="img-fluid" src="assets/img/yantai.png" loading="lazy" decoding="async" alt="Yantai, China, 2026" />
+                        </a>
+                    </div>
+                </div>  
+                <div class="text-center mt-4">
+                    <button type="button" id="travel-toggle" class="btn btn-outline-dark rounded-pill px-4 py-2"
+                            aria-expanded="false" aria-controls="travel-gallery" hidden>
+                        Explore more memories
+                    </button>
+                    <p id="travel-count" class="text-muted small mt-3 mb-0"></p>
                 </div>
             </div>
         </div>
@@ -973,6 +1022,33 @@
     <!-- 14. Core theme JS -->
     <script src="js/scripts.js"></script>
 
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const gallery = document.getElementById("travel-gallery");
+            const toggle = document.getElementById("travel-toggle");
+            const count = document.getElementById("travel-count");
+            const previewCount = 6;
+            let expanded = false;
+            // Keep adding trips in chronological order in the HTML.
+            const items = Array.from(gallery.children).reverse();
+            items.forEach(item => gallery.appendChild(item));
+            function updateGallery() {
+                items.forEach((item, index) => {
+                    item.hidden = !expanded && index >= previewCount;
+                });
+                toggle.textContent = expanded ? "Show less ↑" : `Explore more memories (+${items.length - previewCount}) ↓`;
+                toggle.setAttribute("aria-expanded", String(expanded));
+                toggle.hidden = items.length <= previewCount;
+                if (window.AOS) AOS.refresh();
+            }
+            toggle.addEventListener("click", function () {
+                expanded = !expanded;
+                updateGallery();
+                if (!expanded) gallery.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+            updateGallery();
+        });
+    </script>
 </body>
 <!-------------------------------------------------->
 
