@@ -1,6 +1,6 @@
 <!-------------------------------------------------->
 <!-- Title: Hyeok's personal website source codes -->
-<!------------- Last Update: Dec 16, 2026 -----------> 
+<!------------- Last Update: Dec 25, 2026 -----------> 
 <!-------------------------------------------------->
 <!DOCTYPE html>
 <html lang="en">
@@ -618,21 +618,26 @@
                 <div class="row gx-4 gx-lg-5 justify-content-center">
                     <div class="col-lg-6 col-md-8">
                         <!-- Vinyl Record Container -->
-                        <div class="vinyl-container position-relative" onclick="showPopup('popup-modal-5')">
+                        <div class="vinyl-container position-relative" onclick="showPopup('popup-modal-6')">
                             <!-- Album Cover -->
-                            <img src="assets/img/beatles_abbey_road.png" alt="Vinyl Cover"
+                            <img src="assets/img/wings_wings_at_the_speed_of_sound.png" alt="Vinyl Cover"
                                 class="album-cover img-fluid rounded-circle">
                             <!-- Rotating Vinyl -->
                             <div class="vinyl-disc"></div>
                         </div>
-                        <h4 class="mt-4">"The End" - The Beatles</h4>
-                        <p class="lead mb-5">From the album <em>Abbey Road</em> (1969)</p>
+                        <h4 class="mt-4">"Silly Love Songs" - Paul McCartney and Wings</h4>
+                        <p class="lead mb-5">From the album <em>Wings at the Speed of Sound</em> (1976)</p>
                     </div>
                 </div>
             </div>
         </div>
         <div class="container px-4 px-lg-5">
             <div class="d-flex flex-row justify-content-center flex-wrap gap-2">
+                <div class="history-list">
+                    <div class="history-item" onclick="showPopup('popup-modal-5')">
+                        <img src="assets/img/beatles_abbey_road.png" class="history-cover">
+                    </div>
+                </div>
                 <div class="history-list">
                     <div class="history-item" onclick="showPopup('popup-modal-4')">
                         <img src="assets/img/wings_band_on_the_run.jpg" class="history-cover">
@@ -653,16 +658,27 @@
                         <img src="assets/img/rolling_stones_let_it_bleed.jpg" class="history-cover">
                     </div>
                 </div>
-                <div class="history-list">
+                <!--<div class="history-list">
                     <div class="history-item" onclick="showPopup()">
                         <img src="assets/img/vinyl.png" class="history-cover">
                     </div>
-                </div>
+                </div>-->
             </div>
         </div>        
     </section>
 
     <!-- Popup Modal -->
+    <div id="popup-modal-6" class="popup-modal">
+        <div class="popup-content">
+            <span class="close-btn" onclick="closePopup('popup-modal-6')">&times;</span>
+            <h4>"Silly Love Songs" - Paul McCartney and Wings</h4>
+            <h5>From the album <i>Wings at the Speed of Sound</i> (1976)</h5>
+            <p>As we all know, this past year has seen AI permeate and reshape our lives at an even faster pace than in the preceding two or three years. While there was considerable debate for some time, we have now reached a point where no one, regardless of their field or profession, can confidently claim to be immune to the influence of AI. If anyone still believes otherwise, perhaps it is worth asking whether they have truly experienced enough of what AI can do. For the past several years, we have repeatedly heard arguments along the lines of "AI is better at this, but that still requires a human touch." We now live in an age where such claims may hold true one moment and become obsolete the next. The truth is that no one, from the leaders of frontier AI labs to everyday users of AI, knows exactly what lies ahead. We simply find ourselves standing in the midst of a profound transformation that will forever be remembered in human history. </br>
+               These days, many people are asking what will remain uniquely human in the years to come. One of the most widely shared answers is work that involves human emotions. I find this argument quite compelling, and if I were to distill it into a single word, that word would be "love." Intelligence alone is not what makes us fully human. When we look closely at what makes a piece of work, a product, or an achievement truly special, we often find that it is rooted in love — love for a partner, love for one's family, and ultimately, love for humanity itself. From the industry in which we work to the broader spectrum of human life, I would venture to predict that what matters most in the future will be how well we embody our love for humanity in what we create. Which models we use, which agents we employ, what methodologies we adopt, and how much human intelligence we bring into the process will all become merely means to an end. What will ultimately define the value of our creations and achievements is the presence and depth of the love for humanity behind them. The coming age will belong to those who earnestly pursue love. </br> 
+               Meanwhile, those with a more dystopian outlook fear that AI will lead to the decline of humanity, that we will all become overly dependent on AI and gradually lose our ability to think for ourselves. Whether or not humans will become less intelligent will undoubtedly remain a subject of debate. Yet I firmly believe that we are entering an age in which love for humanity will matter more than ever. And a timeless masterpiece from fifty years ago offers its own perspective on the matter: <i>"Love doesn't come in a minute. Sometimes it doesn't come at all. I only know that when I'm in it. It isn't silly, no it isn't silly, love isn't silly at all."</i> Indeed, in the age to come, our intellectual faculties may well diminish, but we, as human beings, will never become fools. For we have love. </br> <i><b>written in December 2026.</b></i></p>
+        </div>
+    </div>
+
     <div id="popup-modal-5" class="popup-modal">
         <div class="popup-content">
             <span class="close-btn" onclick="closePopup('popup-modal-5')">&times;</span>
