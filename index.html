@@ -46,6 +46,15 @@
             #travel-gallery .caption-content .h2 { font-size: .78rem; }
             #travel-gallery .caption-content p { display: none; }
         }
+        /* Travel photo viewer — independent of the vinyl popups. */
+        #travel-photo-viewer { border: 0; padding: 0; background: transparent; color: white; width: min(94vw, 1200px); max-width: 94vw; max-height: 94vh; overflow: auto; }
+        #travel-photo-viewer::backdrop { background: rgba(0,0,0,.88); }
+        #travel-photo-viewer .travel-photo-panel { position: relative; text-align: center; padding: 42px 12px 16px; }
+        #travel-photo-viewer img { display: block; max-width: 100%; max-height: 74vh; width: auto; height: auto; object-fit: contain; margin: 0 auto; }
+        #travel-photo-viewer h4 { margin: 16px 0 6px; }
+        #travel-photo-viewer p { margin: 0; color: #ddd; }
+        #travel-photo-close { position: absolute; top: 0; right: 8px; border: 0; background: transparent; color: white; font-size: 32px; line-height: 1; cursor: pointer; }
+        #travel-gallery .portfolio-item { cursor: zoom-in; }
     </style>
 </head>
 <!-------------------------------------------------->
@@ -439,7 +448,7 @@
                 </div>
                 <div class="row gx-0" id="travel-gallery">
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/france.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> France & Spain, March, 2009 </div>
@@ -450,7 +459,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/newyork.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Eastside, USA & Canada, August, 2017 </div>
@@ -461,7 +470,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/macau.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Hongkong & Macau, January, 2018 </div>
@@ -473,7 +482,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/osaka.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Osaka & Kyoto, Japan, April, 2018 </div>
@@ -485,7 +494,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/austria.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Austria & Czech Republic, July, 2022 </div>
@@ -497,7 +506,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/vietnam.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> DaNang & HoiAn, Vietnam, January, 2023 </div>
@@ -509,7 +518,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/tokyo.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Tokyo & Hakone, Japan, February, 2023 </div>
@@ -521,7 +530,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/sydney.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Sydney, Australia, July, 2023 </div>
@@ -533,7 +542,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/newyork2.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Newyork, USA, October, 2023 </div>
@@ -545,7 +554,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/sweden.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Sweden & Norway, August, 2024 </div>
@@ -557,7 +566,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/sandiego.jpg">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Atlanta & San Diego, USA, November, 2024 </div>
@@ -569,7 +578,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/fukuoka.jpg">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Eastern Kyushu, Japan, February, 2025 </div>
@@ -581,7 +590,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/kazak.jpg">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Kazakhstan & Kyrgyzstan, May, 2025 </div>
@@ -592,7 +601,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/newyork3.jpg">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Eastside, USA & Canada, July, 2025 </div>
@@ -603,7 +612,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/nagoya.jpg">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Nagoya, Japan, September, 2025 </div>
@@ -614,7 +623,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/nsw.jpg">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> New South Wales, Australia, December, 2025 </div>
@@ -625,7 +634,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/sapporo.jpg">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2"> Hokkaido, Japan, May, 2026 </div>
@@ -636,7 +645,7 @@
                         </a>
                     </div>
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/hiroshima.jpg">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2">Hiroshima, Japan, October, 2026</div>
@@ -647,7 +656,7 @@
                         </a>
                     </div>  
                     <div class="col-lg-6">
-                        <a class="portfolio-item" href="https://www.instagram.com/hyeok_travel/">
+                        <a class="portfolio-item" href="assets/img/yantai.png">
                             <div class="caption">
                                 <div class="caption-content">
                                     <div class="h2">Yantai, China, December, 2026</div>
@@ -669,6 +678,16 @@
         </div>
     </section>
     <!--  style="filter: grayscale(100%);" -->
+
+    <!-- Travel photo viewer -->
+    <dialog id="travel-photo-viewer" aria-labelledby="travel-photo-title">
+        <div class="travel-photo-panel">
+            <button type="button" id="travel-photo-close" aria-label="Close photo" autofocus>&times;</button>
+            <img id="travel-photo-image" alt="" />
+            <h4 id="travel-photo-title"></h4>
+            <p id="travel-photo-description"></p>
+        </div>
+    </dialog>
 
     <!-- 8.5 I Also Love Vinyl -->
     <section class="content-section bg-dark text-white text-center" id="vinyl">
@@ -1037,6 +1056,36 @@
             const gallery = document.getElementById("travel-gallery");
             const toggle = document.getElementById("travel-toggle");
             const count = document.getElementById("travel-count");
+            // Open the original travel photo in a reusable lightbox.
+            const viewer = document.getElementById("travel-photo-viewer");
+            const photo = document.getElementById("travel-photo-image");
+            const photoClose = document.getElementById("travel-photo-close");
+            let previousFocus = null;
+            let previousOverflow = "";
+            gallery.addEventListener("click", function (event) {
+                const link = event.target.closest(".portfolio-item");
+                if (!link || !gallery.contains(link) || typeof viewer.showModal !== "function") return;
+                const image = link.querySelector("img");
+                if (!image) return;
+                event.preventDefault();
+                previousFocus = link;
+                previousOverflow = document.body.style.overflow;
+                photo.src = image.currentSrc || image.src;
+                photo.alt = image.alt;
+                document.getElementById("travel-photo-title").textContent = link.querySelector(".h2")?.textContent.trim() || image.alt;
+                document.getElementById("travel-photo-description").textContent = link.querySelector(".caption-content p")?.textContent.trim() || "";
+                viewer.showModal();
+                document.body.style.overflow = "hidden";
+            });
+            photoClose.addEventListener("click", () => viewer.close());
+            viewer.addEventListener("click", event => {
+                if (event.target === viewer) viewer.close();
+            });
+            viewer.addEventListener("close", () => {
+                document.body.style.overflow = previousOverflow;
+                photo.removeAttribute("src");
+                if (previousFocus) previousFocus.focus({ preventScroll: true });
+            });
             const previewCount = 6;
             let expanded = false;
             // Keep adding trips in chronological order in the HTML.
